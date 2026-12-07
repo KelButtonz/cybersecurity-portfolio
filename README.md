@@ -19,6 +19,11 @@ Cybersecurity student at **Saint Francis University**, with an Associate of Scie
 | Authentication and Access Controls | Active Directory, security groups, folder permissions, and access verification. | [Read report](reports/authentication-and-access-controls.pdf) |
 | Backup and Recovery | Windows Server backups, recovery operations, and availability concepts. | [Read report](reports/backup-and-recovery.pdf) |
 
+## Disaster Recovery and Business Continuity
+
+**Unwritten Worlds Game Studios | Disaster Recovery Plan & Policy**  
+An academic case study for a fictional game development studio, focused on disaster recovery planning, backup architecture, data protection, and recovery verification. Full report pending academic clearance and publication review.
+
 ## University Research
 
 **Saint Francis University RISE | Ground-Tier Instrumentation**  

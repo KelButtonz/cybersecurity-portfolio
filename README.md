@@ -22,7 +22,7 @@ Cybersecurity student at **Saint Francis University**, with an Associate of Scie
 ## Disaster Recovery and Business Continuity
 
 **Unwritten Worlds Game Studios | Disaster Recovery Plan & Policy**  
-An academic case study for a fictional game development studio, focused on disaster recovery planning, backup architecture, data protection, and recovery verification. [Read the full report](reports/unwritten-worlds-disaster-recovery-policy.md) (web edition with tables and recreated diagrams).
+An academic case study for a fictional game development studio, focused on disaster recovery planning, backup architecture, data protection, and recovery verification. [Read the full report (PDF)](reports/FinalDraft%20CSA%20332%20Revised%20Exam.pdf) · [Web edition](reports/unwritten-worlds-disaster-recovery-policy.md).
 
 ## University Research
 

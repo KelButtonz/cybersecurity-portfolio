@@ -6,6 +6,7 @@ Cybersecurity student at **Saint Francis University**, with an Associate of Scie
 
 | Project | Description | Report |
 | --- | --- | --- |
+| **Clampet Forensic Investigation** | Verified a forensic image and correlated Windows profiles, registry records, browser history, email, and documents. | [Read portfolio report](reports/clampet-forensic-investigation.pdf) |
 | **Mantooth Forensic Investigation** | Examined a forensic disk image, Windows Registry artifacts, browser and email history, event logs, and deleted files. | [Read report](reports/mantooth-forensic-investigation.pdf) |
 | **Precious Forensic Investigation** | Used Autopsy and Registry Explorer to review Windows user activity, storage devices, email, and file artifacts. | [Read report](reports/precious-forensic-investigation.pdf) |
 | **Incident Response and Forensic Analysis** | Investigated packet-capture and disk-image evidence, including suspected spyware and possible data exfiltration. | [Read lab report](reports/incident-response-and-forensics.pdf) |

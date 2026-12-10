@@ -6,6 +6,7 @@ This directory contains selected reports from my cybersecurity coursework at Sai
 
 | Project | Description |
 |---|---|
+| [Clampet Forensic Investigation](clampet-forensic-investigation.pdf) | Verified a forensic image and reviewed Windows profiles, registry artifacts, browser history, email, and documents. |
 | [Mantooth Forensic Investigation](mantooth-forensic-investigation.pdf) | Examining digital evidence, Windows Registry artifacts, user activity, and system logs. |
 | [Precious Forensic Investigation](precious-forensic-investigation.pdf) | Investigating a forensic disk image using Autopsy and Registry Explorer. |
 | [Incident Response and Forensic Analysis](incident-response-and-forensics.pdf) | Analyzing network captures, disk images, and evidence of suspicious system activity. |
